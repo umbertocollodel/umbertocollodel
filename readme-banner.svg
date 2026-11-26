@@ -6,9 +6,9 @@
   <text x="40" y="73" font-size="12" fill="#888888">Senior Economist · Monetary Policy · Central Bank of Malta  |  PhD, Paris School of Economics</text>
 
   <rect x="40" y="88" width="3" height="52" rx="1.5" fill="#534AB7"/>
-  <text x="52" y="101" font-size="13" fill="#555555">I study how information anticipates macroeconomic stress — in central bank</text>
-  <text x="52" y="117" font-size="13" fill="#555555">language, retail prices, news flows, and capital movements. Combining</text>
-  <text x="52" y="133" font-size="13" fill="#555555">econometrics with LLMs and alternative data for early-warning tools.</text>
+  <text x="52" y="101" font-size="13" fill="#555555">Macroeconomist with expertise in advanced and emerging economies — eight years</text>
+  <text x="52" y="117" font-size="13" fill="#555555">across the Eurosystem, the IMF and academia. Research on how markets price</text>
+  <text x="52" y="133" font-size="13" fill="#555555">monetary policy and political risk, and on early warning of sudden stops.</text>
 
   <rect x="40" y="154" width="130" height="20" rx="10" fill="#FAECE7"/>
   <text x="105" y="168" font-size="10" font-weight="500" fill="#712B13" text-anchor="middle">Early warning systems</text>
@@ -42,8 +42,8 @@
   <rect x="40" y="288" width="700" height="3" rx="1.5" fill="#D4537E"/>
   <text x="56" y="308" font-size="10" font-weight="600" fill="#aaaaaa">01  ·  Journal of Macroeconomics, 2026</text>
   <text x="56" y="324" font-size="12" font-weight="600" fill="#1a1a1a">Market-based monetary policy uncertainty shocks in the euro area</text>
-  <text x="56" y="340" font-size="11" fill="#666666">A market-based measure of monetary policy uncertainty — the change in OIS rate dispersion around ECB announcements — shows that</text>
-  <text x="56" y="353" font-size="11" fill="#666666">policy meetings raise uncertainty regardless of the surprise sign, lifting yields, depressing equities and raising euro FX volatility.</text>
+  <text x="56" y="340" font-size="11" fill="#666666">Measures policy uncertainty as the change in OIS-rate dispersion around ECB announcements: meetings raise it whatever the</text>
+  <text x="56" y="353" font-size="11" fill="#666666">surprise sign, lifting yields and euro volatility and lowering equities.</text>
   <rect x="56" y="364" width="60" height="16" rx="8" fill="#FBEAF0"/>
   <text x="86" y="375" font-size="10" font-weight="500" fill="#993556" text-anchor="middle">OIS · ECB</text>
   <rect x="122" y="364" width="88" height="16" rx="8" fill="#FBEAF0"/>
@@ -57,9 +57,9 @@
   <text x="56" y="422" font-size="10" font-weight="600" fill="#aaaaaa">02  ·  arXiv, 2026</text>
   <text x="56" y="438" font-size="12" font-weight="600" fill="#1a1a1a">Jawboning the Fed: do markets listen</text>
   <text x="56" y="452" font-size="12" font-weight="600" fill="#1a1a1a">when administrations talk?</text>
-  <text x="56" y="469" font-size="11" fill="#666666">Reuters newswires 1988–2025, classified by an LLM</text>
-  <text x="56" y="482" font-size="11" fill="#666666">ensemble: dovish pressure lowers near-term rate</text>
-  <text x="56" y="495" font-size="11" fill="#666666">expectations — accommodation, not lost credibility.</text>
+  <text x="56" y="469" font-size="11" fill="#666666">Dovish presidential pressure cuts near-term rate</text>
+  <text x="56" y="482" font-size="11" fill="#666666">expectations ~1 bp per event, with breakevens</text>
+  <text x="56" y="495" font-size="11" fill="#666666">unmoved. Hawkish pressure has no effect.</text>
   <rect x="56" y="508" width="100" height="16" rx="8" fill="#E6F1FB"/>
   <text x="106" y="519" font-size="10" font-weight="500" fill="#185FA5" text-anchor="middle">Text classification</text>
   <rect x="162" y="508" width="98" height="16" rx="8" fill="#E6F1FB"/>
@@ -74,8 +74,8 @@
   <text x="416" y="438" font-size="12" font-weight="600" fill="#1a1a1a">Interpreting the Interpreter: post-ECB</text>
   <text x="416" y="452" font-size="12" font-weight="600" fill="#1a1a1a">volatility with LLM agents</text>
   <text x="416" y="469" font-size="11" fill="#666666">30 simulated LLM traders read ECB press conferences;</text>
-  <text x="416" y="482" font-size="11" fill="#666666">their disagreement tracks realised OIS volatility</text>
-  <text x="416" y="495" font-size="11" fill="#666666">across 293 Governing Council meetings.</text>
+  <text x="416" y="482" font-size="11" fill="#666666">their disagreement correlates ~0.5 with realised OIS</text>
+  <text x="416" y="495" font-size="11" fill="#666666">volatility across 293 Governing Council meetings.</text>
   <rect x="416" y="508" width="34" height="16" rx="8" fill="#EEEDFE"/>
   <text x="433" y="519" font-size="10" font-weight="500" fill="#534AB7" text-anchor="middle">LLMs</text>
   <rect x="456" y="508" width="28" height="16" rx="8" fill="#EEEDFE"/>
@@ -89,9 +89,9 @@
   <text x="56" y="584" font-size="10" font-weight="600" fill="#aaaaaa">04  ·  RBA Research Discussion Paper 2026-05</text>
   <text x="56" y="600" font-size="12" font-weight="600" fill="#1a1a1a">Real GDP forecasts by</text>
   <text x="56" y="614" font-size="12" font-weight="600" fill="#1a1a1a">international organisations</text>
-  <text x="56" y="631" font-size="11" fill="#666666">Accuracy and rationality of the growth forecasts</text>
-  <text x="56" y="644" font-size="11" fill="#666666">that shape policy at international organisations</text>
-  <text x="56" y="657" font-size="11" fill="#666666">and in national governments.</text>
+  <text x="56" y="631" font-size="11" fill="#666666">Compares international organisations&#39; growth</text>
+  <text x="56" y="644" font-size="11" fill="#666666">forecasts with other forecasters, tests their</text>
+  <text x="56" y="657" font-size="11" fill="#666666">rationality and asks why it is rejected.</text>
   <rect x="56" y="670" width="104" height="16" rx="8" fill="#FAEEDA"/>
   <text x="108" y="681" font-size="10" font-weight="500" fill="#633806" text-anchor="middle">Forecast evaluation</text>
   <rect x="166" y="670" width="92" height="16" rx="8" fill="#FAEEDA"/>
@@ -100,12 +100,12 @@
   <!-- Card 05 — Nowcasting -->
   <rect x="400" y="564" width="340" height="148" rx="8" fill="#ffffff" stroke="#e8e8e8" stroke-width="0.75"/>
   <rect x="400" y="564" width="340" height="3" rx="1.5" fill="#1D9E75"/>
-  <text x="416" y="584" font-size="10" font-weight="600" fill="#aaaaaa">05  ·  Central Bank of Malta, 2025</text>
+  <text x="416" y="584" font-size="10" font-weight="600" fill="#aaaaaa">05  ·  CBM Research Bulletin, 2025</text>
   <text x="416" y="600" font-size="12" font-weight="600" fill="#1a1a1a">Crumbs make a loaf: nowcasting</text>
   <text x="416" y="614" font-size="12" font-weight="600" fill="#1a1a1a">inflation with online prices</text>
-  <text x="416" y="631" font-size="11" fill="#666666">Over two million daily web-scraped supermarket</text>
-  <text x="416" y="644" font-size="11" fill="#666666">prices, classified with LLMs, improve out-of-sample</text>
-  <text x="416" y="657" font-size="11" fill="#666666">food inflation nowcasts for Malta.</text>
+  <text x="416" y="631" font-size="11" fill="#666666">2,700+ products and two million daily web-scraped</text>
+  <text x="416" y="644" font-size="11" fill="#666666">supermarket prices, classified with LLMs, improve</text>
+  <text x="416" y="657" font-size="11" fill="#666666">nowcasts of Maltese food inflation (~16% of HICP).</text>
   <rect x="416" y="670" width="64" height="16" rx="8" fill="#E1F5EE"/>
   <text x="448" y="681" font-size="10" font-weight="500" fill="#0F6E56" text-anchor="middle">Nowcasting</text>
   <rect x="486" y="670" width="72" height="16" rx="8" fill="#E1F5EE"/>
@@ -118,8 +118,8 @@
   <rect x="40" y="726" width="700" height="3" rx="1.5" fill="#888780"/>
   <text x="56" y="746" font-size="10" font-weight="600" fill="#aaaaaa">06  ·  PhD thesis, Paris School of Economics, 2022</text>
   <text x="56" y="762" font-size="12" font-weight="600" fill="#1a1a1a">The interplay between macroeconomic forecasting, financial crises and complexity</text>
-  <text x="56" y="778" font-size="11" fill="#666666">Early warning systems for external crises; growth forecast errors across institutions, the business cycle and politics;</text>
-  <text x="56" y="791" font-size="11" fill="#666666">and the Complex Crises Database, built from IMF archival documents on crisis discourse.</text>
+  <text x="56" y="778" font-size="11" fill="#666666">Early warning systems for sudden stops and external crises; growth forecast errors across institutions, the business</text>
+  <text x="56" y="791" font-size="11" fill="#666666">cycle and politics; and the Complex Crises Database, built from IMF archival documents on crisis discourse.</text>
   <rect x="56" y="802" width="80" height="16" rx="8" fill="#F1EFE8"/>
   <text x="96" y="813" font-size="10" font-weight="500" fill="#5F5E5A" text-anchor="middle">Early warnings</text>
   <rect x="142" y="802" width="74" height="16" rx="8" fill="#F1EFE8"/>
