@@ -1,162 +1,84 @@
-<svg viewBox="0 0 780 1023" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-
-  <rect width="780" height="1023" rx="12" fill="#ffffff" stroke="#e8e8e8" stroke-width="1"/>
-
-  <text x="40" y="54" font-size="24" font-weight="500" fill="#1a1a1a">Umberto Collodel</text>
-  <text x="40" y="73" font-size="12" fill="#888888">Senior Economist · Monetary Policy · Central Bank of Malta  |  PhD, Paris School of Economics</text>
-
-  <rect x="40" y="88" width="3" height="52" rx="1.5" fill="#534AB7"/>
-  <text x="52" y="101" font-size="13" fill="#555555">I study how information anticipates macroeconomic stress — in central bank</text>
-  <text x="52" y="117" font-size="13" fill="#555555">language, retail prices, news flows, and capital movements. Combining</text>
-  <text x="52" y="133" font-size="13" fill="#555555">econometrics with LLMs and alternative data for early-warning tools.</text>
-
-  <rect x="40" y="154" width="130" height="20" rx="10" fill="#FAECE7"/>
-  <text x="105" y="168" font-size="10" font-weight="500" fill="#712B13" text-anchor="middle">Early warning systems</text>
-  <rect x="178" y="154" width="170" height="20" rx="10" fill="#EEEDFE"/>
-  <text x="263" y="168" font-size="10" font-weight="500" fill="#3C3489" text-anchor="middle">Monetary policy communication</text>
-  <rect x="356" y="154" width="130" height="20" rx="10" fill="#E1F5EE"/>
-  <text x="421" y="168" font-size="10" font-weight="500" fill="#085041" text-anchor="middle">Real-time forecasting</text>
-  <rect x="494" y="154" width="145" height="20" rx="10" fill="#FAEEDA"/>
-  <text x="566" y="168" font-size="10" font-weight="500" fill="#633806" text-anchor="middle">LLMs &amp; alternative data</text>
-  <rect x="647" y="154" width="93" height="20" rx="10" fill="#E6F1FB"/>
-  <text x="693" y="168" font-size="10" font-weight="500" fill="#0C447C" text-anchor="middle">Macro-financial</text>
-
-  <line x1="40" y1="190" x2="740" y2="190" stroke="#eeeeee" stroke-width="1"/>
-
-  <text x="40" y="209" font-size="10" font-weight="600" letter-spacing="0.09em" fill="#999999">EXPERIENCE</text>
-
-  <rect x="40" y="217" width="10" height="10" rx="2" fill="#534AB7"/>
-  <text x="58" y="227" font-size="12" font-weight="600" fill="#1a1a1a">Central Bank of Malta</text>
-  <text x="58" y="241" font-size="11" fill="#888888">Senior Economist, Monetary Policy · 2023–present</text>
-
-  <rect x="400" y="217" width="10" height="10" rx="2" fill="#185FA5"/>
-  <text x="418" y="227" font-size="12" font-weight="600" fill="#1a1a1a">International Monetary Fund</text>
-  <text x="418" y="241" font-size="11" fill="#888888">Research Officer &amp; Consultant · IEO</text>
-
-  <line x1="40" y1="260" x2="740" y2="260" stroke="#eeeeee" stroke-width="1"/>
-
-  <text x="40" y="279" font-size="10" font-weight="600" letter-spacing="0.09em" fill="#999999">RESEARCH</text>
-
-  <!-- Card 01 — full width -->
-  <rect x="40" y="288" width="700" height="100" rx="8" fill="#ffffff" stroke="#e8e8e8" stroke-width="0.75"/>
-  <rect x="40" y="288" width="700" height="3" rx="1.5" fill="#D4537E"/>
-  <text x="56" y="308" font-size="10" font-weight="600" fill="#aaaaaa">01  ·  Journal of Macroeconomics, 2026</text>
-  <text x="56" y="324" font-size="12" font-weight="600" fill="#1a1a1a">Market-based monetary policy uncertainty shocks in the euro area</text>
-  <text x="56" y="340" font-size="11" fill="#666666">A market-based measure of monetary policy uncertainty — the change in OIS rate dispersion around ECB announcements — shows that</text>
-  <text x="56" y="353" font-size="11" fill="#666666">policy meetings raise uncertainty regardless of the surprise sign, lifting yields, depressing equities and raising euro FX volatility.</text>
-  <rect x="56" y="364" width="60" height="16" rx="8" fill="#FBEAF0"/>
-  <text x="86" y="375" font-size="10" font-weight="500" fill="#993556" text-anchor="middle">OIS · ECB</text>
-  <rect x="122" y="364" width="88" height="16" rx="8" fill="#FBEAF0"/>
-  <text x="166" y="375" font-size="10" font-weight="500" fill="#993556" text-anchor="middle">Market uncertainty</text>
-  <rect x="216" y="364" width="96" height="16" rx="8" fill="#FBEAF0"/>
-  <text x="264" y="375" font-size="10" font-weight="500" fill="#993556" text-anchor="middle">Asset prices · Euro</text>
-
-  <!-- Card 02 — Jawboning the Fed -->
-  <rect x="40" y="402" width="340" height="148" rx="8" fill="#ffffff" stroke="#e8e8e8" stroke-width="0.75"/>
-  <rect x="40" y="402" width="340" height="3" rx="1.5" fill="#185FA5"/>
-  <text x="56" y="422" font-size="10" font-weight="600" fill="#aaaaaa">02  ·  arXiv, 2026</text>
-  <text x="56" y="438" font-size="12" font-weight="600" fill="#1a1a1a">Jawboning the Fed: do markets listen</text>
-  <text x="56" y="452" font-size="12" font-weight="600" fill="#1a1a1a">when administrations talk?</text>
-  <text x="56" y="469" font-size="11" fill="#666666">Reuters newswires 1988–2025, classified by an LLM</text>
-  <text x="56" y="482" font-size="11" fill="#666666">ensemble: dovish pressure lowers near-term rate</text>
-  <text x="56" y="495" font-size="11" fill="#666666">expectations — accommodation, not lost credibility.</text>
-  <rect x="56" y="508" width="100" height="16" rx="8" fill="#E6F1FB"/>
-  <text x="106" y="519" font-size="10" font-weight="500" fill="#185FA5" text-anchor="middle">Text classification</text>
-  <rect x="162" y="508" width="98" height="16" rx="8" fill="#E6F1FB"/>
-  <text x="211" y="519" font-size="10" font-weight="500" fill="#185FA5" text-anchor="middle">Fed funds futures</text>
-  <rect x="266" y="508" width="28" height="16" rx="8" fill="#E6F1FB"/>
-  <text x="280" y="519" font-size="10" font-weight="500" fill="#185FA5" text-anchor="middle">Fed</text>
-
-  <!-- Card 03 — Interpreting the Interpreter -->
-  <rect x="400" y="402" width="340" height="148" rx="8" fill="#ffffff" stroke="#e8e8e8" stroke-width="0.75"/>
-  <rect x="400" y="402" width="340" height="3" rx="1.5" fill="#534AB7"/>
-  <text x="416" y="422" font-size="10" font-weight="600" fill="#aaaaaa">03  ·  CBM Working Paper 4/2026</text>
-  <text x="416" y="438" font-size="12" font-weight="600" fill="#1a1a1a">Interpreting the Interpreter: post-ECB</text>
-  <text x="416" y="452" font-size="12" font-weight="600" fill="#1a1a1a">volatility with LLM agents</text>
-  <text x="416" y="469" font-size="11" fill="#666666">30 simulated LLM traders read ECB press conferences;</text>
-  <text x="416" y="482" font-size="11" fill="#666666">their disagreement tracks realised OIS volatility</text>
-  <text x="416" y="495" font-size="11" fill="#666666">across 293 Governing Council meetings.</text>
-  <rect x="416" y="508" width="34" height="16" rx="8" fill="#EEEDFE"/>
-  <text x="433" y="519" font-size="10" font-weight="500" fill="#534AB7" text-anchor="middle">LLMs</text>
-  <rect x="456" y="508" width="28" height="16" rx="8" fill="#EEEDFE"/>
-  <text x="470" y="519" font-size="10" font-weight="500" fill="#534AB7" text-anchor="middle">ECB</text>
-  <rect x="490" y="508" width="86" height="16" rx="8" fill="#EEEDFE"/>
-  <text x="533" y="519" font-size="10" font-weight="500" fill="#534AB7" text-anchor="middle">Monetary policy</text>
-
-  <!-- Card 04 — GDP forecasts -->
-  <rect x="40" y="564" width="340" height="148" rx="8" fill="#ffffff" stroke="#e8e8e8" stroke-width="0.75"/>
-  <rect x="40" y="564" width="340" height="3" rx="1.5" fill="#BA7517"/>
-  <text x="56" y="584" font-size="10" font-weight="600" fill="#aaaaaa">04  ·  RBA Research Discussion Paper 2026-05</text>
-  <text x="56" y="600" font-size="12" font-weight="600" fill="#1a1a1a">Real GDP forecasts by</text>
-  <text x="56" y="614" font-size="12" font-weight="600" fill="#1a1a1a">international organisations</text>
-  <text x="56" y="631" font-size="11" fill="#666666">Accuracy and rationality of the growth forecasts</text>
-  <text x="56" y="644" font-size="11" fill="#666666">that shape policy at international organisations</text>
-  <text x="56" y="657" font-size="11" fill="#666666">and in national governments.</text>
-  <rect x="56" y="670" width="104" height="16" rx="8" fill="#FAEEDA"/>
-  <text x="108" y="681" font-size="10" font-weight="500" fill="#633806" text-anchor="middle">Forecast evaluation</text>
-  <rect x="166" y="670" width="92" height="16" rx="8" fill="#FAEEDA"/>
-  <text x="212" y="681" font-size="10" font-weight="500" fill="#633806" text-anchor="middle">Rationality tests</text>
-
-  <!-- Card 05 — Nowcasting -->
-  <rect x="400" y="564" width="340" height="148" rx="8" fill="#ffffff" stroke="#e8e8e8" stroke-width="0.75"/>
-  <rect x="400" y="564" width="340" height="3" rx="1.5" fill="#1D9E75"/>
-  <text x="416" y="584" font-size="10" font-weight="600" fill="#aaaaaa">05  ·  Central Bank of Malta, 2025</text>
-  <text x="416" y="600" font-size="12" font-weight="600" fill="#1a1a1a">Crumbs make a loaf: nowcasting</text>
-  <text x="416" y="614" font-size="12" font-weight="600" fill="#1a1a1a">inflation with online prices</text>
-  <text x="416" y="631" font-size="11" fill="#666666">Over two million daily web-scraped supermarket</text>
-  <text x="416" y="644" font-size="11" fill="#666666">prices, classified with LLMs, improve out-of-sample</text>
-  <text x="416" y="657" font-size="11" fill="#666666">food inflation nowcasts for Malta.</text>
-  <rect x="416" y="670" width="64" height="16" rx="8" fill="#E1F5EE"/>
-  <text x="448" y="681" font-size="10" font-weight="500" fill="#0F6E56" text-anchor="middle">Nowcasting</text>
-  <rect x="486" y="670" width="72" height="16" rx="8" fill="#E1F5EE"/>
-  <text x="522" y="681" font-size="10" font-weight="500" fill="#0F6E56" text-anchor="middle">Web scraping</text>
-  <rect x="564" y="670" width="65" height="16" rx="8" fill="#E1F5EE"/>
-  <text x="596" y="681" font-size="10" font-weight="500" fill="#0F6E56" text-anchor="middle">Small states</text>
-
-  <!-- Card 06 — PhD thesis, full width -->
-  <rect x="40" y="726" width="700" height="100" rx="8" fill="#ffffff" stroke="#e8e8e8" stroke-width="0.75"/>
-  <rect x="40" y="726" width="700" height="3" rx="1.5" fill="#888780"/>
-  <text x="56" y="746" font-size="10" font-weight="600" fill="#aaaaaa">06  ·  PhD thesis, Paris School of Economics, 2022</text>
-  <text x="56" y="762" font-size="12" font-weight="600" fill="#1a1a1a">The interplay between macroeconomic forecasting, financial crises and complexity</text>
-  <text x="56" y="778" font-size="11" fill="#666666">Early warning systems for external crises; growth forecast errors across institutions, the business cycle and politics;</text>
-  <text x="56" y="791" font-size="11" fill="#666666">and the Complex Crises Database, built from IMF archival documents on crisis discourse.</text>
-  <rect x="56" y="802" width="80" height="16" rx="8" fill="#F1EFE8"/>
-  <text x="96" y="813" font-size="10" font-weight="500" fill="#5F5E5A" text-anchor="middle">Early warnings</text>
-  <rect x="142" y="802" width="74" height="16" rx="8" fill="#F1EFE8"/>
-  <text x="179" y="813" font-size="10" font-weight="500" fill="#5F5E5A" text-anchor="middle">IMF archives</text>
-  <rect x="222" y="802" width="82" height="16" rx="8" fill="#F1EFE8"/>
-  <text x="263" y="813" font-size="10" font-weight="500" fill="#5F5E5A" text-anchor="middle">Forecast errors</text>
-
-  <line x1="40" y1="840" x2="740" y2="840" stroke="#eeeeee" stroke-width="1"/>
-
-  <text x="40" y="859" font-size="10" font-weight="600" letter-spacing="0.09em" fill="#999999">DATA</text>
-
-  <!-- Complex Crises Database -->
-  <rect x="40" y="868" width="700" height="86" rx="8" fill="#ffffff" stroke="#e8e8e8" stroke-width="0.75"/>
-  <rect x="40" y="868" width="700" height="3" rx="1.5" fill="#888780"/>
-  <text x="56" y="888" font-size="10" font-weight="600" fill="#aaaaaa">PSE Working Paper 2021-47  ·  with Manuel Bétin (OECD)</text>
-  <text x="56" y="904" font-size="12" font-weight="600" fill="#1a1a1a">The Complex Crises Database: 70 years of macroeconomic crises</text>
-  <text x="56" y="920" font-size="11" fill="#666666">Text mining of ~23,000 IMF country reports to detect crises: 20 types of economic, financial and non-economic events,</text>
-  <text x="56" y="933" font-size="11" fill="#666666">181 countries, 1950–2019. Open data on Harvard Dataverse.</text>
-
-  <line x1="40" y1="968" x2="740" y2="968" stroke="#eeeeee" stroke-width="1"/>
-
-  <text x="40" y="986" font-size="10" font-weight="600" letter-spacing="0.09em" fill="#999999">STACK</text>
-  <rect x="40" y="994" width="24" height="18" rx="5" fill="#f5f5f5" stroke="#e8e8e8" stroke-width="0.5"/>
-  <text x="52" y="1006" font-size="11" fill="#666666" text-anchor="middle">R</text>
-  <rect x="70" y="994" width="42" height="18" rx="5" fill="#f5f5f5" stroke="#e8e8e8" stroke-width="0.5"/>
-  <text x="91" y="1006" font-size="11" fill="#666666" text-anchor="middle">Python</text>
-  <rect x="118" y="994" width="28" height="18" rx="5" fill="#f5f5f5" stroke="#e8e8e8" stroke-width="0.5"/>
-  <text x="132" y="1006" font-size="11" fill="#666666" text-anchor="middle">SQL</text>
-  <rect x="152" y="994" width="36" height="18" rx="5" fill="#f5f5f5" stroke="#e8e8e8" stroke-width="0.5"/>
-  <text x="170" y="1006" font-size="11" fill="#666666" text-anchor="middle">LaTeX</text>
-  <rect x="194" y="994" width="26" height="18" rx="5" fill="#f5f5f5" stroke="#e8e8e8" stroke-width="0.5"/>
-  <text x="207" y="1006" font-size="11" fill="#666666" text-anchor="middle">Git</text>
-  <rect x="226" y="994" width="36" height="18" rx="5" fill="#f5f5f5" stroke="#e8e8e8" stroke-width="0.5"/>
-  <text x="244" y="1006" font-size="11" fill="#666666" text-anchor="middle">HTML</text>
-
-  <text x="430" y="986" font-size="10" font-weight="600" letter-spacing="0.09em" fill="#999999">FIND ME</text>
-  <text x="430" y="1006" font-size="12" fill="#185FA5">umbertocollodel.github.io</text>
-  <text x="620" y="1006" font-size="12" fill="#185FA5">LinkedIn</text>
-
+<svg viewBox="0 0 780 977" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="780" height="977" rx="12" fill="#F7F6F2"/>
+  <clipPath id="ph"><rect x="40" y="40" width="88" height="88"/></clipPath>
+  <image x="40" y="40" width="88" height="88" clip-path="url(#ph)" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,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"/>
+  <text x="40" y="168" font-size="30" fill="#161616" font-family="'DM Serif Display', Georgia, 'Times New Roman', serif">Umberto</text>
+  <text x="40" y="200" font-size="30" fill="#161616" font-family="'DM Serif Display', Georgia, 'Times New Roman', serif">Collodel</text>
+  <text x="40" y="234" font-size="12" fill="#3B3934" font-family="'Courier Prime', 'Courier New', Courier, monospace">Macroeconomist with expertise</text>
+  <text x="40" y="252" font-size="12" fill="#3B3934" font-family="'Courier Prime', 'Courier New', Courier, monospace">in advanced and emerging</text>
+  <text x="40" y="270" font-size="12" fill="#3B3934" font-family="'Courier Prime', 'Courier New', Courier, monospace">economies — eight years</text>
+  <text x="40" y="288" font-size="12" fill="#3B3934" font-family="'Courier Prime', 'Courier New', Courier, monospace">across the Eurosystem, the</text>
+  <text x="40" y="306" font-size="12" fill="#3B3934" font-family="'Courier Prime', 'Courier New', Courier, monospace">IMF and academia.</text>
+  <text x="40" y="338" font-size="10" fill="#8A2B24" font-weight="600" letter-spacing="0.16em">POLICY</text>
+  <text x="40" y="355" font-size="12" fill="#3B3934">Briefing the Governor of the Central</text>
+  <text x="40" y="372" font-size="12" fill="#3B3934">Bank of Malta on the macro outlook</text>
+  <text x="40" y="389" font-size="12" fill="#3B3934">and policy advice ahead of ECB</text>
+  <text x="40" y="406" font-size="12" fill="#3B3934">Governing Council meetings.</text>
+  <text x="40" y="437" font-size="10" fill="#8A2B24" font-weight="600" letter-spacing="0.16em">RESEARCH</text>
+  <text x="40" y="454" font-size="12" fill="#3B3934">Reading the macroeconomy before</text>
+  <text x="40" y="471" font-size="12" fill="#3B3934">official data arrive — from how</text>
+  <text x="40" y="488" font-size="12" fill="#3B3934">markets price monetary policy and</text>
+  <text x="40" y="505" font-size="12" fill="#3B3934">political risk to early warning of</text>
+  <text x="40" y="522" font-size="12" fill="#3B3934">sudden stops. Built on market data,</text>
+  <text x="40" y="539" font-size="12" fill="#3B3934">news, LLMs and agentic AI pipelines.</text>
+  <line x1="40" y1="566" x2="260" y2="566" stroke="#DEDBD3"/>
+  <text x="40" y="590" font-size="10" fill="#5E5B55" font-weight="600" letter-spacing="0.16em">EXPERIENCE</text>
+  <text x="40" y="608" font-size="12" fill="#161616">Central Bank of Malta</text>
+  <text x="40" y="625" font-size="12" fill="#161616">IMF Independent Evaluation Office</text>
+  <text x="40" y="651" font-size="10" fill="#5E5B55" font-weight="600" letter-spacing="0.16em">EDUCATION</text>
+  <text x="40" y="669" font-size="12" fill="#161616">PhD, Paris School of Economics, 2022</text>
+  <text x="40" y="685" font-size="11" fill="#5E5B55">Supervisor: Prof. Agnès Bénassy-Quéré</text>
+  <text x="300" y="52" font-size="10" fill="#5E5B55" font-weight="600" letter-spacing="0.16em">PUBLISHED</text>
+  <line x1="300" y1="64" x2="740" y2="64" stroke="#DEDBD3"/>
+  <text x="300" y="88" font-size="11" fill="#8A2B24" font-weight="600">2026</text>
+  <text x="348" y="88" font-size="15" fill="#161616" font-family="'DM Serif Display', Georgia, 'Times New Roman', serif">Market-Based Monetary Policy Uncertainty Shocks in</text>
+  <text x="348" y="107" font-size="15" fill="#161616" font-family="'DM Serif Display', Georgia, 'Times New Roman', serif">the Euro Area</text>
+  <text x="348" y="127" font-size="11" fill="#5E5B55">with Vanessa Kunzmann · Journal of Macroeconomics</text>
+  <line x1="300" y1="148" x2="740" y2="148" stroke="#DEDBD3"/>
+  <text x="300" y="182" font-size="10" fill="#5E5B55" font-weight="600" letter-spacing="0.16em">WORKING PAPERS</text>
+  <line x1="300" y1="194" x2="740" y2="194" stroke="#DEDBD3"/>
+  <text x="300" y="218" font-size="11" fill="#8A2B24" font-weight="600">2026</text>
+  <text x="348" y="218" font-size="15" fill="#161616" font-family="'DM Serif Display', Georgia, 'Times New Roman', serif">Jawboning the Fed: Do Markets Listen When</text>
+  <text x="348" y="237" font-size="15" fill="#161616" font-family="'DM Serif Display', Georgia, 'Times New Roman', serif">Administrations Talk?</text>
+  <text x="348" y="257" font-size="11" fill="#5E5B55">with Michela Baretti and Jacopo Zacchè · arXiv 2610.32300</text>
+  <line x1="300" y1="278" x2="740" y2="278" stroke="#DEDBD3"/>
+  <text x="300" y="302" font-size="11" fill="#8A2B24" font-weight="600">2026</text>
+  <text x="348" y="302" font-size="15" fill="#161616" font-family="'DM Serif Display', Georgia, 'Times New Roman', serif">Interpreting the Interpreter: Can We Model</text>
+  <text x="348" y="321" font-size="15" fill="#161616" font-family="'DM Serif Display', Georgia, 'Times New Roman', serif">post-ECB Conferences Volatility with LLM Agents?</text>
+  <text x="348" y="341" font-size="11" fill="#5E5B55">CBM Working Paper 4/2026</text>
+  <line x1="300" y1="362" x2="740" y2="362" stroke="#DEDBD3"/>
+  <text x="300" y="386" font-size="11" fill="#8A2B24" font-weight="600">2026</text>
+  <text x="348" y="386" font-size="15" fill="#161616" font-family="'DM Serif Display', Georgia, 'Times New Roman', serif">Real GDP Forecasts by International Organisations</text>
+  <text x="348" y="406" font-size="11" fill="#5E5B55">with Martin McCarthy and Prakash Loungani · RBA RDP 2026-05</text>
+  <line x1="300" y1="427" x2="740" y2="427" stroke="#DEDBD3"/>
+  <text x="300" y="451" font-size="11" fill="#8A2B24" font-weight="600">2025</text>
+  <text x="348" y="451" font-size="15" fill="#161616" font-family="'DM Serif Display', Georgia, 'Times New Roman', serif">Crumbs Make a Loaf: Using Online Product Prices to</text>
+  <text x="348" y="470" font-size="15" fill="#161616" font-family="'DM Serif Display', Georgia, 'Times New Roman', serif">Nowcast Inflation</text>
+  <text x="348" y="490" font-size="11" fill="#5E5B55">with Massimo Giovannini and Sarah Spiteri · CBM Research Bulletin 2025</text>
+  <line x1="300" y1="511" x2="740" y2="511" stroke="#DEDBD3"/>
+  <text x="300" y="545" font-size="10" fill="#5E5B55" font-weight="600" letter-spacing="0.16em">POLICY PAPERS</text>
+  <line x1="300" y1="557" x2="740" y2="557" stroke="#DEDBD3"/>
+  <text x="300" y="581" font-size="11" fill="#8A2B24" font-weight="600">2023</text>
+  <text x="348" y="581" font-size="15" fill="#161616" font-family="'DM Serif Display', Georgia, 'Times New Roman', serif">The IMF's Forecasting and Policy Advice</text>
+  <text x="348" y="600" font-size="15" fill="#161616" font-family="'DM Serif Display', Georgia, 'Times New Roman', serif">Formulation Processes</text>
+  <text x="348" y="620" font-size="11" fill="#5E5B55">IMF Independent Evaluation Office · Background Paper 4</text>
+  <line x1="300" y1="641" x2="740" y2="641" stroke="#DEDBD3"/>
+  <text x="300" y="675" font-size="10" fill="#5E5B55" font-weight="600" letter-spacing="0.16em">THESIS &amp; DATA</text>
+  <line x1="300" y1="687" x2="740" y2="687" stroke="#DEDBD3"/>
+  <text x="300" y="711" font-size="11" fill="#8A2B24" font-weight="600">2022</text>
+  <text x="348" y="711" font-size="15" fill="#161616" font-family="'DM Serif Display', Georgia, 'Times New Roman', serif">The Interplay between Macroeconomic Forecasting,</text>
+  <text x="348" y="730" font-size="15" fill="#161616" font-family="'DM Serif Display', Georgia, 'Times New Roman', serif">Financial Crises and Complexity</text>
+  <text x="348" y="750" font-size="11" fill="#5E5B55">PhD thesis, Paris School of Economics</text>
+  <line x1="300" y1="771" x2="740" y2="771" stroke="#DEDBD3"/>
+  <text x="300" y="795" font-size="11" fill="#8A2B24" font-weight="600">2021</text>
+  <text x="348" y="795" font-size="15" fill="#161616" font-family="'DM Serif Display', Georgia, 'Times New Roman', serif">The Complex Crises Database: 70 Years of</text>
+  <text x="348" y="814" font-size="15" fill="#161616" font-family="'DM Serif Display', Georgia, 'Times New Roman', serif">Macroeconomic Crises</text>
+  <text x="348" y="834" font-size="11" fill="#5E5B55">with Manuel Bétin · Harvard Dataverse</text>
+  <line x1="300" y1="855" x2="740" y2="855" stroke="#DEDBD3"/>
+  <line x1="40" y1="891" x2="740" y2="891" stroke="#DEDBD3"/>
+  <text x="40" y="917" font-size="10" fill="#5E5B55" font-weight="600" letter-spacing="0.16em">STACK</text>
+  <text x="300" y="917" font-size="10" fill="#5E5B55" font-weight="600" letter-spacing="0.16em">FIND ME</text>
+  <text x="40" y="937" font-size="12" fill="#3B3934">R · Python · SQL · LaTeX · Git · HTML</text>
+  <text x="300" y="937" font-size="12" fill="#8A2B24" font-weight="500">umbertocollodel.github.io</text>
+  <text x="480" y="937" font-size="12" fill="#8A2B24" font-weight="500">LinkedIn</text>
 </svg>
